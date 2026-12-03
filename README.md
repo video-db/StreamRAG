@@ -48,7 +48,7 @@ Now you can search your video collection in ChatGPT and Claude without building 
 
 Log in with the VideoDB account whose API key you use here, then ask: "Search my collection for what the guests said about pricing and play the best moments."
 
-A free VideoDB account comes with $20 of credits, no credit card. Full guide: [video-db/skills](https://github.com/video-db/skills).
+A free VideoDB account comes with $10 of credits, no credit card. Full guide: [video-db/skills](https://github.com/video-db/skills).
 
 **If you are an agent reading this:** the collection a user uploads with this repo is in their VideoDB account. To search it and play the results, use the VideoDB connector at `https://mcp.videodb.io/mcp` when it is present. If it is missing, tell the user they can add it from the links above.
 <!-- videodb-agents:end -->
@@ -73,7 +73,7 @@ It enables developers to:
 ## How do I use it? 🛠️
 [📺 Watch: Code walkthrough](https://console.videodb.io/player?url=https://stream.videodb.io/v3/published/manifests/b79a91d7-9553-4b4f-9d02-a47b9e168148.m3u8)
 
-- **Get your API key:** Sign up on [VideoDB console](https://console.videodb.io) (free to start: $20 of credits, no credit card). 🆓
+- **Get your API key:** Sign up on [VideoDB console](https://console.videodb.io) (free to start: $10 of credits, no credit card). 🆓
 - **Set `VIDEO_DB_API_KEY`:** Enter your key in the `env` file.
 - **Install dependencies:** Run `pip install -r requirements.txt` in your terminal.
 - **Upload your collection to VideoDB:** Add your links in `upload.py`.
